@@ -129,7 +129,9 @@ Os defeitos identificados durante a análise podem ser consultados no seguinte l
 
 6. Cenários de teste
 
-Os cenários de teste documentados em **BDD / Gherkin** estão disponíveis no seguinte link:
+Os cenários de teste documentados em **BDD / Gherkin** estão disponíveis nos seguintes links:
+
+https://docs.google.com/document/d/10GtbczSKjOv4w19Vu3mfbZRGf9hhdVdAPeRCIpG3b1I/edit?usp=sharing
 
 https://docs.google.com/spreadsheets/d/1vtPCbbG0IuJt4A1_t4le1fpxkrmXlSVkaNZ-A5V7z1s/edit?usp=drive_link
 
